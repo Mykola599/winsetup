@@ -1,0 +1,1157 @@
+[
+ {
+  "id": "telemetry",
+  "name": "Telemetry - Disable",
+  "category": "Privacy",
+  "desc": "Stop sending diagnostic data",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+    "name": "AllowTelemetry",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   },
+   {
+    "type": "cmd",
+    "run": "Stop-Service DiagTrack -Force -ErrorAction SilentlyContinue; Set-Service DiagTrack -StartupType Disabled",
+    "undo": "Set-Service DiagTrack -StartupType Automatic; Start-Service DiagTrack"
+   }
+  ],
+  "name_ru": "Телеметрия — отключить",
+  "desc_ru": "Не отправлять диагностику в Microsoft"
+ },
+ {
+  "id": "activity",
+  "name": "Activity History - Disable",
+  "category": "Privacy",
+  "desc": "No timeline/activity upload",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+    "name": "EnableActivityFeed",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   },
+   {
+    "type": "reg",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+    "name": "PublishUserActivities",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   },
+   {
+    "type": "reg",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+    "name": "UploadUserActivities",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   }
+  ],
+  "name_ru": "История действий — отключить",
+  "desc_ru": "Без журнала действий и его отправки"
+ },
+ {
+  "id": "adid",
+  "name": "Advertising ID - Disable",
+  "category": "Privacy",
+  "desc": "Disable per-user ad ID",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\AdvertisingInfo",
+    "name": "Enabled",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   }
+  ],
+  "name_ru": "Рекламный ID — отключить",
+  "desc_ru": "Отключить персональный рекламный идентификатор"
+ },
+ {
+  "id": "location",
+  "name": "Location Tracking - Disable",
+  "category": "Privacy",
+  "desc": "Deny location access",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\location",
+    "name": "Value",
+    "kind": "string",
+    "value": "Deny",
+    "undo": "Allow"
+   }
+  ],
+  "name_ru": "Геолокация — отключить",
+  "desc_ru": "Запретить приложениям доступ к местоположению"
+ },
+ {
+  "id": "consumer",
+  "name": "ConsumerFeatures - Disable",
+  "category": "Privacy",
+  "desc": "No suggested apps auto-install",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+    "name": "DisableWindowsConsumerFeatures",
+    "kind": "dword",
+    "value": 1,
+    "undo": 0
+   },
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SilentInstalledAppsEnabled",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   },
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-338388Enabled",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   }
+  ],
+  "name_ru": "Рекомендуемые приложения — отключить",
+  "desc_ru": "Не ставить рекламные приложения автоматически"
+ },
+ {
+  "id": "tips",
+  "name": "Tips, ads and suggestions - Disable",
+  "category": "Privacy",
+  "desc": "Lock screen/Settings/Start suggestions off",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-338389Enabled",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   },
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-353694Enabled",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   },
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-353696Enabled",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   },
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SoftLandingEnabled",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   }
+  ],
+  "name_ru": "Советы и реклама — отключить",
+  "desc_ru": "Убрать рекламу на экране блокировки, в настройках и Пуске"
+ },
+ {
+  "id": "bing",
+  "name": "Start Menu Bing Search - Disable",
+  "category": "Privacy",
+  "desc": "No web results in Start search",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Explorer",
+    "name": "DisableSearchBoxSuggestions",
+    "kind": "dword",
+    "value": 1,
+    "undo": 0
+   }
+  ],
+  "name_ru": "Bing в поиске Пуска — отключить",
+  "desc_ru": "Без веб-результатов в поиске Windows"
+ },
+ {
+  "id": "copilot",
+  "name": "Copilot - Disable",
+  "category": "Privacy",
+  "desc": "Turn off Windows Copilot",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsCopilot",
+    "name": "TurnOffWindowsCopilot",
+    "kind": "dword",
+    "value": 1,
+    "undo": 0
+   }
+  ],
+  "name_ru": "Copilot — отключить",
+  "desc_ru": "Выключить Windows Copilot"
+ },
+ {
+  "id": "recall",
+  "name": "Windows Recall - Disable",
+  "category": "Privacy",
+  "desc": "Turn off Recall snapshots",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsAI",
+    "name": "DisableAIDataAnalysis",
+    "kind": "dword",
+    "value": 1,
+    "undo": 0
+   }
+  ],
+  "name_ru": "Recall — отключить",
+  "desc_ru": "Выключить снимки экрана Recall"
+ },
+ {
+  "id": "stickykeys",
+  "name": "Sticky Keys - Disable",
+  "category": "Accessibility",
+  "desc": "No popup after pressing Shift 5 times",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "Control Panel\\Accessibility\\StickyKeys",
+    "name": "Flags",
+    "kind": "string",
+    "value": "58",
+    "undo": "510"
+   },
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "Control Panel\\Accessibility\\Keyboard Response",
+    "name": "Flags",
+    "kind": "string",
+    "value": "122",
+    "undo": "126"
+   },
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "Control Panel\\Accessibility\\ToggleKeys",
+    "name": "Flags",
+    "kind": "string",
+    "value": "58",
+    "undo": "62"
+   }
+  ],
+  "name_ru": "Залипание клавиш — отключить",
+  "desc_ru": "Без окна после пяти нажатий Shift"
+ },
+ {
+  "id": "mouseaccel",
+  "name": "Mouse Acceleration - Disable",
+  "category": "Input",
+  "desc": "Flat 1:1 pointer movement",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "Control Panel\\Mouse",
+    "name": "MouseSpeed",
+    "kind": "string",
+    "value": "0",
+    "undo": "1"
+   },
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "Control Panel\\Mouse",
+    "name": "MouseThreshold1",
+    "kind": "string",
+    "value": "0",
+    "undo": "6"
+   },
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "Control Panel\\Mouse",
+    "name": "MouseThreshold2",
+    "kind": "string",
+    "value": "0",
+    "undo": "10"
+   }
+  ],
+  "name_ru": "Ускорение мыши — отключить",
+  "desc_ru": "Точное движение курсора 1:1"
+ },
+ {
+  "id": "fileext",
+  "name": "File Extensions - Show",
+  "category": "Explorer",
+  "desc": "Show .exe, .png etc.",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "name": "HideFileExt",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   }
+  ],
+  "name_ru": "Показывать расширения файлов",
+  "desc_ru": "Видеть .exe, .png и т.д."
+ },
+ {
+  "id": "hidden",
+  "name": "Hidden Files - Show",
+  "category": "Explorer",
+  "desc": "Show hidden files and folders",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "name": "Hidden",
+    "kind": "dword",
+    "value": 1,
+    "undo": 2
+   }
+  ],
+  "name_ru": "Показывать скрытые файлы",
+  "desc_ru": "Скрытые папки и файлы видны"
+ },
+ {
+  "id": "thispc",
+  "name": "Explorer opens This PC",
+  "category": "Explorer",
+  "desc": "Instead of Home/Quick access",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "name": "LaunchTo",
+    "kind": "dword",
+    "value": 1,
+    "undo": 2
+   }
+  ],
+  "name_ru": "Проводник открывается на «Этот компьютер»",
+  "desc_ru": "Вместо «Главная»"
+ },
+ {
+  "id": "classicmenu",
+  "name": "Classic Right-Click Menu",
+  "category": "Explorer",
+  "desc": "Win10 style context menu (restart Explorer)",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "cmd",
+    "run": "reg add 'HKCU\\Software\\Classes\\CLSID\\{86ca1aa0-34aa-4e8b-a509-50c905bae2a2}\\InprocServer32' /f /ve",
+    "undo": "reg delete 'HKCU\\Software\\Classes\\CLSID\\{86ca1aa0-34aa-4e8b-a509-50c905bae2a2}' /f"
+   }
+  ],
+  "name_ru": "Классическое меню правой кнопки",
+  "desc_ru": "Меню как в Windows 10 (перезапустить Проводник)"
+ },
+ {
+  "id": "endtask",
+  "name": "End Task With Right Click",
+  "category": "Explorer",
+  "desc": "Taskbar context menu: End task",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced\\TaskbarDeveloperSettings",
+    "name": "TaskbarEndTask",
+    "kind": "dword",
+    "value": 1,
+    "undo": 0
+   }
+  ],
+  "name_ru": "Завершить задачу в меню панели задач",
+  "desc_ru": "Пункт «Завершить задачу» по правому клику"
+ },
+ {
+  "id": "widgets",
+  "name": "Widgets - Disable",
+  "category": "Taskbar",
+  "desc": "Remove the widgets button",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Dsh",
+    "name": "AllowNewsAndInterests",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   },
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "name": "TaskbarDa",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   }
+  ],
+  "name_ru": "Виджеты — отключить",
+  "desc_ru": "Убрать кнопку виджетов"
+ },
+ {
+  "id": "taskview",
+  "name": "Task View button - Hide",
+  "category": "Taskbar",
+  "desc": "Hide task view",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "name": "ShowTaskViewButton",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   }
+  ],
+  "name_ru": "Кнопка «Представление задач» — скрыть",
+  "desc_ru": "Убрать лишнюю кнопку"
+ },
+ {
+  "id": "searchbox",
+  "name": "Taskbar Search - Hide",
+  "category": "Taskbar",
+  "desc": "Hide search box",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Search",
+    "name": "SearchboxTaskbarMode",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   }
+  ],
+  "name_ru": "Поиск на панели задач — скрыть",
+  "desc_ru": "Убрать строку поиска"
+ },
+ {
+  "id": "taskbarleft",
+  "name": "Taskbar Aligned Left",
+  "category": "Taskbar",
+  "desc": "Start button on the left",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "name": "TaskbarAl",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   }
+  ],
+  "name_ru": "Меню Пуск слева",
+  "desc_ru": "Значки панели задач по левому краю"
+ },
+ {
+  "id": "darktheme",
+  "name": "Dark Theme",
+  "category": "Appearance",
+  "desc": "Dark mode for apps and system",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Themes\\Personalize",
+    "name": "AppsUseLightTheme",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   },
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Themes\\Personalize",
+    "name": "SystemUsesLightTheme",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   }
+  ],
+  "name_ru": "Тёмная тема Windows",
+  "desc_ru": "Тёмное оформление системы и приложений"
+ },
+ {
+  "id": "gamedvr",
+  "name": "Game DVR / Game Bar capture - Disable",
+  "category": "Gaming",
+  "desc": "No background capture overhead",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "System\\GameConfigStore",
+    "name": "GameDVR_Enabled",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   },
+   {
+    "type": "reg",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\GameDVR",
+    "name": "AllowGameDVR",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   }
+  ],
+  "name_ru": "Game DVR — отключить",
+  "desc_ru": "Без фоновой записи игр, меньше нагрузки"
+ },
+ {
+  "id": "gamemode",
+  "name": "Game Mode - Enable",
+  "category": "Gaming",
+  "desc": "Prioritize games",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\GameBar",
+    "name": "AutoGameModeEnabled",
+    "kind": "dword",
+    "value": 1,
+    "undo": 0
+   }
+  ],
+  "name_ru": "Игровой режим — включить",
+  "desc_ru": "Приоритет для игр"
+ },
+ {
+  "id": "gpusched",
+  "name": "Hardware-accelerated GPU scheduling",
+  "category": "Gaming",
+  "desc": "HAGS on (reboot needed)",
+  "advanced": true,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers",
+    "name": "HwSchMode",
+    "kind": "dword",
+    "value": 2,
+    "undo": 1
+   }
+  ],
+  "name_ru": "Аппаратное планирование GPU",
+  "desc_ru": "Включить HAGS (нужна перезагрузка)"
+ },
+ {
+  "id": "ultimate",
+  "name": "Ultimate Performance power plan",
+  "category": "Performance",
+  "desc": "Not for laptops",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "cmd",
+    "run": "powercfg -duplicatescheme e9a42b02-d5df-448d-aa00-03f14749eb61; powercfg -setactive e9a42b02-d5df-448d-aa00-03f14749eb61",
+    "undo": "powercfg -setactive 381b4222-f694-41f0-9685-ff5bb260df2e"
+   }
+  ],
+  "name_ru": "План питания «Максимальная производительность»",
+  "desc_ru": "Не для ноутбуков"
+ },
+ {
+  "id": "hibernate",
+  "name": "Hibernation - Disable",
+  "category": "Performance",
+  "desc": "Frees disk space (size of RAM)",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "cmd",
+    "run": "powercfg -h off",
+    "undo": "powercfg -h on"
+   }
+  ],
+  "name_ru": "Гибернация — отключить",
+  "desc_ru": "Освобождает место на диске (размер ОЗУ)"
+ },
+ {
+  "id": "fastboot",
+  "name": "Fast Startup - Disable",
+  "category": "Performance",
+  "desc": "Real shutdown, fewer driver glitches",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Power",
+    "name": "HiberbootEnabled",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   }
+  ],
+  "name_ru": "Быстрый запуск — отключить",
+  "desc_ru": "Настоящее выключение, меньше глюков драйверов"
+ },
+ {
+  "id": "delivopt",
+  "name": "Delivery Optimization - Disable",
+  "category": "Performance",
+  "desc": "No P2P update upload",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\DeliveryOptimization",
+    "name": "DODownloadMode",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   }
+  ],
+  "name_ru": "Оптимизация доставки — отключить",
+  "desc_ru": "Не раздавать обновления другим ПК"
+ },
+ {
+  "id": "bgapps",
+  "name": "Background Apps - Disable",
+  "category": "Performance",
+  "desc": "Stop UWP apps in background",
+  "advanced": true,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\BackgroundAccessApplications",
+    "name": "GlobalUserDisabled",
+    "kind": "dword",
+    "value": 1,
+    "undo": 0
+   }
+  ],
+  "name_ru": "Фоновые приложения — отключить",
+  "desc_ru": "Запретить работу приложений в фоне"
+ },
+ {
+  "id": "visualfx",
+  "name": "Visual Effects - Best Performance",
+  "category": "Performance",
+  "desc": "Disables animations",
+  "advanced": true,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\VisualEffects",
+    "name": "VisualFXSetting",
+    "kind": "dword",
+    "value": 2,
+    "undo": 0
+   }
+  ],
+  "name_ru": "Визуальные эффекты — максимум скорости",
+  "desc_ru": "Отключить анимации"
+ },
+ {
+  "id": "teredo",
+  "name": "Teredo - Disable",
+  "category": "Network",
+  "desc": "Legacy IPv6 tunneling",
+  "advanced": true,
+  "actions": [
+   {
+    "type": "cmd",
+    "run": "netsh interface teredo set state disabled",
+    "undo": "netsh interface teredo set state default"
+   }
+  ],
+  "name_ru": "Teredo — отключить",
+  "desc_ru": "Устаревший IPv6-туннель"
+ },
+ {
+  "id": "longpaths",
+  "name": "Long Paths - Enable",
+  "category": "System",
+  "desc": "Paths over 260 chars",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\FileSystem",
+    "name": "LongPathsEnabled",
+    "kind": "dword",
+    "value": 1,
+    "undo": 0
+   }
+  ],
+  "name_ru": "Длинные пути — включить",
+  "desc_ru": "Пути длиннее 260 символов"
+ },
+ {
+  "id": "reservedstorage",
+  "name": "Reserved Storage - Disable",
+  "category": "System",
+  "desc": "Frees ~7 GB",
+  "advanced": true,
+  "actions": [
+   {
+    "type": "cmd",
+    "run": "DISM /Online /Set-ReservedStorageState /State:Disabled",
+    "undo": "DISM /Online /Set-ReservedStorageState /State:Enabled"
+   }
+  ],
+  "name_ru": "Зарезервированное хранилище — отключить",
+  "desc_ru": "Освобождает около 7 ГБ"
+ },
+ {
+  "id": "onedrive",
+  "name": "OneDrive - Remove",
+  "category": "Debloat",
+  "desc": "Uninstall OneDrive",
+  "advanced": true,
+  "actions": [
+   {
+    "type": "cmd",
+    "run": "Stop-Process -Name OneDrive -Force -ErrorAction SilentlyContinue; & \"$env:SystemRoot\\System32\\OneDriveSetup.exe\" /uninstall; & \"$env:SystemRoot\\SysWOW64\\OneDriveSetup.exe\" /uninstall"
+   }
+  ],
+  "name_ru": "OneDrive — удалить",
+  "desc_ru": "Полностью удалить OneDrive"
+ },
+ {
+  "id": "tempclean",
+  "name": "Temporary Files - Remove",
+  "category": "Debloat",
+  "desc": "Clean %TEMP% and Windows temp",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "cmd",
+    "run": "Remove-Item \"$env:TEMP\\*\" -Recurse -Force -ErrorAction SilentlyContinue; Remove-Item \"$env:SystemRoot\\Temp\\*\" -Recurse -Force -ErrorAction SilentlyContinue"
+   }
+  ],
+  "name_ru": "Временные файлы — удалить",
+  "desc_ru": "Очистка TEMP и временных файлов Windows"
+ },
+ {
+  "id": "restartexplorer",
+  "name": "Restart Explorer",
+  "category": "Debloat",
+  "desc": "Apply taskbar/Explorer changes now",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "cmd",
+    "run": "Stop-Process -Name explorer -Force"
+   }
+  ],
+  "name_ru": "Перезапустить Проводник",
+  "desc_ru": "Применить изменения панели задач сейчас"
+ },
+ {
+  "id": "lockspotlight",
+  "name": "Lock screen fun facts - Disable",
+  "name_ru": "Подсказки на экране блокировки — отключить",
+  "category": "Privacy",
+  "desc": "No tips and ads on lock screen",
+  "desc_ru": "Без советов и рекламы на экране блокировки",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "RotatingLockScreenOverlayEnabled",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   },
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "RotatingLockScreenEnabled",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   }
+  ]
+ },
+ {
+  "id": "werr",
+  "name": "Error Reporting - Disable",
+  "name_ru": "Отчёты об ошибках — отключить",
+  "category": "Privacy",
+  "desc": "Do not send crash reports",
+  "desc_ru": "Не отправлять отчёты о сбоях",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\Windows\\Windows Error Reporting",
+    "name": "Disabled",
+    "kind": "dword",
+    "value": 1,
+    "undo": 0
+   }
+  ]
+ },
+ {
+  "id": "searchhighlights",
+  "name": "Search highlights - Disable",
+  "name_ru": "Подсказки в поиске — отключить",
+  "category": "Privacy",
+  "desc": "No doodles/trending in search box",
+  "desc_ru": "Без картинок и трендов в поиске",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\SearchSettings",
+    "name": "IsDynamicSearchBoxEnabled",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   }
+  ]
+ },
+ {
+  "id": "startrecs",
+  "name": "Start menu recommendations - Disable",
+  "name_ru": "Рекомендации в Пуске — отключить",
+  "category": "Privacy",
+  "desc": "Hide recommended files and apps",
+  "desc_ru": "Скрыть рекомендуемые файлы и приложения",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "name": "Start_IrisRecommendations",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   },
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "name": "Start_TrackDocs",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   }
+  ]
+ },
+ {
+  "id": "notifsugg",
+  "name": "Notification suggestions - Disable",
+  "name_ru": "Предложения в уведомлениях — отключить",
+  "category": "Privacy",
+  "desc": "No 'finish setting up' nags",
+  "desc_ru": "Без напоминаний «завершите настройку»",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\UserProfileEngagement",
+    "name": "ScoobeSystemSettingEnabled",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   }
+  ]
+ },
+ {
+  "id": "numlock",
+  "name": "NumLock on startup",
+  "name_ru": "NumLock при запуске",
+  "category": "Input",
+  "desc": "Turn NumLock on at the logon screen",
+  "desc_ru": "Включать NumLock на экране входа",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "Control Panel\\Keyboard",
+    "name": "InitialKeyboardIndicators",
+    "kind": "string",
+    "value": "2",
+    "undo": "0"
+   }
+  ]
+ },
+ {
+  "id": "menudelay",
+  "name": "Faster menus",
+  "name_ru": "Быстрые меню",
+  "category": "Appearance",
+  "desc": "Remove menu show delay",
+  "desc_ru": "Меню открываются без задержки",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "Control Panel\\Desktop",
+    "name": "MenuShowDelay",
+    "kind": "string",
+    "value": "0",
+    "undo": "400"
+   }
+  ]
+ },
+ {
+  "id": "startupdelay",
+  "name": "Faster app startup after login",
+  "name_ru": "Быстрый запуск программ после входа",
+  "category": "Performance",
+  "desc": "Remove startup apps delay",
+  "desc_ru": "Убрать задержку автозапуска программ",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Serialize",
+    "name": "StartupDelayInMSec",
+    "kind": "dword",
+    "value": 0,
+    "undo": null
+   }
+  ]
+ },
+ {
+  "id": "seconds",
+  "name": "Show seconds in clock",
+  "name_ru": "Секунды в часах",
+  "category": "Taskbar",
+  "desc": "Seconds in the tray clock",
+  "desc_ru": "Показывать секунды в часах на панели задач",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "name": "ShowSecondsInSystemClock",
+    "kind": "dword",
+    "value": 1,
+    "undo": 0
+   }
+  ]
+ },
+ {
+  "id": "compactexp",
+  "name": "Compact Explorer view",
+  "name_ru": "Компактный вид Проводника",
+  "category": "Explorer",
+  "desc": "Less spacing between files",
+  "desc_ru": "Меньше отступов между файлами",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "name": "UseCompactMode",
+    "kind": "dword",
+    "value": 1,
+    "undo": 0
+   }
+  ]
+ },
+ {
+  "id": "nosleepac",
+  "name": "Never sleep on mains power",
+  "name_ru": "Не засыпать от сети",
+  "category": "Performance",
+  "desc": "PC stays awake when plugged in",
+  "desc_ru": "ПК не уходит в сон при питании от сети",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "cmd",
+    "run": "powercfg -change -standby-timeout-ac 0; powercfg -change -monitor-timeout-ac 30",
+    "undo": "powercfg -change -standby-timeout-ac 30"
+   }
+  ]
+ },
+ {
+  "id": "storagesense",
+  "name": "Storage Sense - Disable",
+  "name_ru": "Контроль памяти — отключить",
+  "category": "System",
+  "desc": "No automatic cleanup",
+  "desc_ru": "Без автоматической очистки диска",
+  "advanced": true,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\StorageSense\\Parameters\\StoragePolicy",
+    "name": "01",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   }
+  ]
+ },
+ {
+  "id": "dnscf",
+  "name": "DNS: Cloudflare (1.1.1.1)",
+  "name_ru": "DNS: Cloudflare (1.1.1.1)",
+  "category": "Network",
+  "desc": "Fast privacy DNS on all adapters",
+  "desc_ru": "Быстрый DNS на всех адаптерах",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "cmd",
+    "run": "Get-NetAdapter | Where-Object Status -eq 'Up' | ForEach-Object { Set-DnsClientServerAddress -InterfaceIndex $_.ifIndex -ServerAddresses ('1.1.1.1','1.0.0.1') }",
+    "undo": "Get-NetAdapter | ForEach-Object { Set-DnsClientServerAddress -InterfaceIndex $_.ifIndex -ResetServerAddresses }"
+   }
+  ]
+ },
+ {
+  "id": "ipv6",
+  "name": "IPv6 - Disable",
+  "name_ru": "IPv6 — отключить",
+  "category": "Network",
+  "desc": "Turn off IPv6 on adapters",
+  "desc_ru": "Выключить IPv6 на адаптерах",
+  "advanced": true,
+  "actions": [
+   {
+    "type": "cmd",
+    "run": "Disable-NetAdapterBinding -Name '*' -ComponentID ms_tcpip6",
+    "undo": "Enable-NetAdapterBinding -Name '*' -ComponentID ms_tcpip6"
+   }
+  ]
+ },
+ {
+  "id": "edgeads",
+  "name": "Edge annoyances - Disable",
+  "name_ru": "Назойливость Edge — отключить",
+  "category": "Debloat",
+  "desc": "No first-run, shopping and sidebar nags",
+  "desc_ru": "Без приветствий, покупок и боковой панели",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "reg",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "HideFirstRunExperience",
+    "kind": "dword",
+    "value": 1,
+    "undo": 0
+   },
+   {
+    "type": "reg",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "HubsSidebarEnabled",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   },
+   {
+    "type": "reg",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "EdgeShoppingAssistantEnabled",
+    "kind": "dword",
+    "value": 0,
+    "undo": 1
+   }
+  ]
+ },
+ {
+  "id": "sysrestorepoint",
+  "name": "System Restore - Enable",
+  "name_ru": "Восстановление системы — включить",
+  "category": "System",
+  "desc": "Needed for restore points",
+  "desc_ru": "Нужно для точек восстановления",
+  "advanced": false,
+  "actions": [
+   {
+    "type": "cmd",
+    "run": "Enable-ComputerRestore -Drive $env:SystemDrive"
+   }
+  ]
+ }
+]

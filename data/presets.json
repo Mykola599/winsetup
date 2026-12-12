@@ -1,0 +1,253 @@
+[
+ {
+  "id": "dev",
+  "name": "Programmer",
+  "name_ru": "Программист",
+  "desc": "Editors, compilers, Git, terminal and tools for coding",
+  "desc_ru": "Редакторы, компиляторы, Git, терминал и всё для кода",
+  "color": [
+   76,
+   139,
+   245
+  ],
+  "apps": [
+   "vscode",
+   "vs2022",
+   "vs2022bt",
+   "git",
+   "github",
+   "rustup",
+   "python",
+   "nodejs",
+   "dotnetsdk8",
+   "cmake",
+   "terminal",
+   "powershell",
+   "docker",
+   "postman",
+   "jetbrains",
+   "notepadpp",
+   "winmerge",
+   "wireshark"
+  ],
+  "tweaks": [
+   "fileext",
+   "hidden",
+   "longpaths",
+   "thispc",
+   "endtask",
+   "darktheme",
+   "stickykeys"
+  ]
+ },
+ {
+  "id": "gamer",
+  "name": "Gaming PC",
+  "name_ru": "Игровой ПК",
+  "desc": "Launchers, Discord, drivers, monitoring and runtimes",
+  "desc_ru": "Лаунчеры, Discord, драйверы, мониторинг и библиотеки",
+  "color": [
+   142,
+   68,
+   173
+  ],
+  "apps": [
+   "steam",
+   "epic",
+   "gog",
+   "battlenet",
+   "ea",
+   "ubisoft",
+   "discord",
+   "nvidiaapp",
+   "afterburner",
+   "hwinfo",
+   "obs",
+   "spotify",
+   "vcredist",
+   "directx",
+   "dotnet8"
+  ],
+  "tweaks": [
+   "gamedvr",
+   "gamemode",
+   "ultimate",
+   "mouseaccel",
+   "delivopt",
+   "stickykeys"
+  ]
+ },
+ {
+  "id": "everyday",
+  "name": "Everyday user",
+  "name_ru": "Обычный пользователь",
+  "desc": "Browser, archiver, player, messenger, office",
+  "desc_ru": "Браузер, архиватор, плеер, мессенджеры, офис",
+  "color": [
+   52,
+   190,
+   120
+  ],
+  "apps": [
+   "chrome",
+   "7zip",
+   "vlc",
+   "telegram",
+   "spotify",
+   "libreoffice",
+   "acrobat",
+   "qbittorrent",
+   "sharex"
+  ],
+  "tweaks": [
+   "fileext",
+   "tips",
+   "consumer",
+   "adid",
+   "bing"
+  ]
+ },
+ {
+  "id": "privacy",
+  "name": "Privacy",
+  "name_ru": "Приватность",
+  "desc": "Private browser, VPN, password manager, encrypted messenger",
+  "desc_ru": "Приватный браузер, VPN, менеджер паролей, защищённые мессенджеры",
+  "color": [
+   230,
+   80,
+   80
+  ],
+  "apps": [
+   "brave",
+   "signal",
+   "bitwarden",
+   "protonvpn",
+   "keepassxc",
+   "malwarebytes",
+   "veracrypt",
+   "shutup10",
+   "tor"
+  ],
+  "tweaks": [
+   "telemetry",
+   "activity",
+   "adid",
+   "location",
+   "copilot",
+   "recall",
+   "bing",
+   "consumer",
+   "tips",
+   "lockspotlight",
+   "werr"
+  ]
+ },
+ {
+  "id": "pccheck",
+  "name": "PC health check",
+  "name_ru": "Проверка ПК",
+  "desc": "Test a new or used PC: disks, CPU, GPU, temperatures",
+  "desc_ru": "Проверка нового или б/у ПК: диски, процессор, видеокарта, температуры",
+  "color": [
+   240,
+   165,
+   50
+  ],
+  "apps": [
+   "crystaldisk",
+   "crystalmark",
+   "hwinfo",
+   "cpuz",
+   "gpuz",
+   "hwmonitor",
+   "furmark",
+   "occt",
+   "coretemp"
+  ],
+  "tweaks": []
+ },
+ {
+  "id": "creator",
+  "name": "Creator / Streamer",
+  "name_ru": "Контент и стримы",
+  "desc": "Streaming, video, audio, graphics",
+  "desc_ru": "Стримы, видео, звук, графика",
+  "color": [
+   22,
+   160,
+   133
+  ],
+  "apps": [
+   "obs",
+   "voicemeeter",
+   "davinci",
+   "kdenlive",
+   "audacity",
+   "gimp",
+   "krita",
+   "blender",
+   "handbrake",
+   "ffmpeg",
+   "vlc"
+  ],
+  "tweaks": []
+ },
+ {
+  "id": "office",
+  "name": "Study and office",
+  "name_ru": "Учёба и офис",
+  "desc": "Documents, notes, PDF, meetings",
+  "desc_ru": "Документы, заметки, PDF, встречи",
+  "color": [
+   41,
+   128,
+   185
+  ],
+  "apps": [
+   "libreoffice",
+   "onlyoffice",
+   "acrobat",
+   "obsidian",
+   "notion",
+   "zoom",
+   "teams",
+   "telegram",
+   "calibre",
+   "drawio"
+  ],
+  "tweaks": [
+   "fileext"
+  ]
+ },
+ {
+  "id": "clean",
+  "name": "Clean Windows",
+  "name_ru": "Чистая Windows",
+  "desc": "Only tweaks: less telemetry, ads and clutter",
+  "desc_ru": "Только твики: меньше телеметрии, рекламы и мусора",
+  "color": [
+   96,
+   102,
+   120
+  ],
+  "apps": [],
+  "tweaks": [
+   "telemetry",
+   "consumer",
+   "tips",
+   "bing",
+   "copilot",
+   "widgets",
+   "taskview",
+   "searchbox",
+   "fileext",
+   "hidden",
+   "classicmenu",
+   "endtask",
+   "stickykeys",
+   "startrecs",
+   "lockspotlight"
+  ]
+ }
+]

@@ -1,0 +1,1602 @@
+[
+ {
+  "id": "firefox",
+  "name": "Firefox",
+  "category": "Browsers",
+  "desc": "Mozilla browser",
+  "desc_ru": "Браузер от Mozilla",
+  "winget": "Mozilla.Firefox",
+  "site": "firefox.com",
+  "url": "https://download.mozilla.org/?product=firefox-latest&os=win64&lang=en-US",
+  "local": "FirefoxSetup.exe",
+  "silent": [
+   "/S"
+  ]
+ },
+ {
+  "id": "chrome",
+  "name": "Chrome",
+  "category": "Browsers",
+  "desc": "Google browser",
+  "desc_ru": "Браузер от Google",
+  "winget": "Google.Chrome",
+  "site": "google.com/chrome",
+  "url": "https://dl.google.com/chrome/install/ChromeStandaloneSetup64.exe",
+  "local": "ChromeSetup.exe",
+  "silent": [
+   "/silent",
+   "/install"
+  ]
+ },
+ {
+  "id": "brave",
+  "name": "Brave",
+  "category": "Browsers",
+  "desc": "Privacy browser with ad block",
+  "desc_ru": "Браузер с блокировкой рекламы",
+  "winget": "Brave.Brave",
+  "site": "brave.com"
+ },
+ {
+  "id": "opera",
+  "name": "Opera",
+  "category": "Browsers",
+  "desc": "Browser with built-in VPN",
+  "desc_ru": "Браузер со встроенным VPN",
+  "winget": "Opera.Opera",
+  "site": "opera.com"
+ },
+ {
+  "id": "operagx",
+  "name": "Opera GX",
+  "category": "Browsers",
+  "desc": "Gaming browser",
+  "desc_ru": "Игровой браузер",
+  "winget": "Opera.OperaGX",
+  "site": "opera.com/gx"
+ },
+ {
+  "id": "vivaldi",
+  "name": "Vivaldi",
+  "category": "Browsers",
+  "desc": "Customizable browser",
+  "desc_ru": "Настраиваемый браузер",
+  "winget": "Vivaldi.Vivaldi",
+  "site": "vivaldi.com"
+ },
+ {
+  "id": "librewolf",
+  "name": "LibreWolf",
+  "category": "Browsers",
+  "desc": "Hardened Firefox",
+  "desc_ru": "Приватный Firefox",
+  "winget": "LibreWolf.LibreWolf",
+  "site": "librewolf.net"
+ },
+ {
+  "id": "zen",
+  "name": "Zen Browser",
+  "category": "Browsers",
+  "desc": "Modern Firefox-based browser",
+  "desc_ru": "Современный браузер на базе Firefox",
+  "winget": "Zen-Team.Zen-Browser",
+  "site": "zen-browser.app"
+ },
+ {
+  "id": "tor",
+  "name": "Tor Browser",
+  "category": "Browsers",
+  "desc": "Anonymous browsing",
+  "desc_ru": "Анонимный браузер",
+  "winget": "TorProject.TorBrowser",
+  "site": "torproject.org"
+ },
+ {
+  "id": "yandex",
+  "name": "Yandex Browser",
+  "category": "Browsers",
+  "desc": "Browser from Yandex",
+  "desc_ru": "Яндекс Браузер",
+  "winget": "Yandex.Browser",
+  "site": "browser.yandex.ru"
+ },
+ {
+  "id": "discord",
+  "name": "Discord",
+  "category": "Communication",
+  "desc": "Voice and text chat",
+  "desc_ru": "Голосовой и текстовый чат",
+  "winget": "Discord.Discord",
+  "site": "discord.com"
+ },
+ {
+  "id": "telegram",
+  "name": "Telegram",
+  "category": "Communication",
+  "desc": "Messenger",
+  "desc_ru": "Мессенджер",
+  "winget": "Telegram.TelegramDesktop",
+  "site": "telegram.org",
+  "url": "https://telegram.org/dl/desktop/win64",
+  "local": "TelegramSetup.exe",
+  "silent": [
+   "/VERYSILENT",
+   "/NORESTART"
+  ]
+ },
+ {
+  "id": "signal",
+  "name": "Signal",
+  "category": "Communication",
+  "desc": "Private messenger",
+  "desc_ru": "Защищённый мессенджер",
+  "winget": "OpenWhisperSystems.Signal",
+  "site": "signal.org"
+ },
+ {
+  "id": "viber",
+  "name": "Viber",
+  "category": "Communication",
+  "desc": "Messenger and calls",
+  "desc_ru": "Мессенджер и звонки",
+  "winget": "Viber.Viber",
+  "site": "viber.com"
+ },
+ {
+  "id": "whatsapp",
+  "name": "WhatsApp",
+  "category": "Communication",
+  "desc": "Messenger",
+  "desc_ru": "Мессенджер",
+  "winget": "WhatsApp.WhatsApp",
+  "site": "whatsapp.com"
+ },
+ {
+  "id": "zoom",
+  "name": "Zoom",
+  "category": "Communication",
+  "desc": "Video meetings",
+  "desc_ru": "Видеоконференции",
+  "winget": "Zoom.Zoom",
+  "site": "zoom.us"
+ },
+ {
+  "id": "teams",
+  "name": "Microsoft Teams",
+  "category": "Communication",
+  "desc": "Chat and meetings",
+  "desc_ru": "Чаты и встречи",
+  "winget": "Microsoft.Teams",
+  "site": "microsoft.com/microsoft-teams"
+ },
+ {
+  "id": "slack",
+  "name": "Slack",
+  "category": "Communication",
+  "desc": "Team chat",
+  "desc_ru": "Чат для команд",
+  "winget": "SlackTechnologies.Slack",
+  "site": "slack.com"
+ },
+ {
+  "id": "teamspeak",
+  "name": "TeamSpeak 3",
+  "category": "Communication",
+  "desc": "Voice chat",
+  "desc_ru": "Голосовой чат",
+  "winget": "TeamSpeakSystems.TeamSpeakClient",
+  "site": "teamspeak.com"
+ },
+ {
+  "id": "thunderbird",
+  "name": "Thunderbird",
+  "category": "Communication",
+  "desc": "Email client",
+  "desc_ru": "Почтовый клиент",
+  "winget": "Mozilla.Thunderbird",
+  "site": "thunderbird.net"
+ },
+ {
+  "id": "element",
+  "name": "Element",
+  "category": "Communication",
+  "desc": "Matrix chat client",
+  "desc_ru": "Клиент Matrix",
+  "winget": "Element.Element",
+  "site": "element.io"
+ },
+ {
+  "id": "steam",
+  "name": "Steam",
+  "category": "Games",
+  "desc": "Game store and launcher",
+  "desc_ru": "Магазин и лаунчер игр",
+  "winget": "Valve.Steam",
+  "site": "store.steampowered.com",
+  "url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+  "local": "SteamSetup.exe",
+  "silent": [
+   "/S"
+  ]
+ },
+ {
+  "id": "epic",
+  "name": "Epic Games Launcher",
+  "category": "Games",
+  "desc": "Epic Games store",
+  "desc_ru": "Магазин Epic Games",
+  "winget": "EpicGames.EpicGamesLauncher",
+  "site": "epicgames.com",
+  "url": "https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/installer/download/EpicGamesLauncherInstaller.msi",
+  "local": "EpicInstaller.msi"
+ },
+ {
+  "id": "gog",
+  "name": "GOG Galaxy",
+  "category": "Games",
+  "desc": "GOG launcher",
+  "desc_ru": "Лаунчер GOG",
+  "winget": "GOG.Galaxy",
+  "site": "gog.com"
+ },
+ {
+  "id": "battlenet",
+  "name": "Battle.net",
+  "category": "Games",
+  "desc": "Blizzard launcher",
+  "desc_ru": "Лаунчер Blizzard",
+  "winget": "Blizzard.BattleNet",
+  "site": "battle.net"
+ },
+ {
+  "id": "ea",
+  "name": "EA app",
+  "category": "Games",
+  "desc": "EA launcher",
+  "desc_ru": "Лаунчер EA",
+  "winget": "ElectronicArts.EADesktop",
+  "site": "ea.com"
+ },
+ {
+  "id": "ubisoft",
+  "name": "Ubisoft Connect",
+  "category": "Games",
+  "desc": "Ubisoft launcher",
+  "desc_ru": "Лаунчер Ubisoft",
+  "winget": "Ubisoft.Connect",
+  "site": "ubisoft.com"
+ },
+ {
+  "id": "heroic",
+  "name": "Heroic Launcher",
+  "category": "Games",
+  "desc": "Epic/GOG open source launcher",
+  "desc_ru": "Открытый лаунчер Epic/GOG",
+  "winget": "HeroicGamesLauncher.HeroicGamesLauncher",
+  "site": "heroicgameslauncher.com"
+ },
+ {
+  "id": "playnite",
+  "name": "Playnite",
+  "category": "Games",
+  "desc": "All your games in one library",
+  "desc_ru": "Все игры в одной библиотеке",
+  "winget": "Playnite.Playnite",
+  "site": "playnite.link"
+ },
+ {
+  "id": "prism",
+  "name": "Prism Launcher",
+  "category": "Games",
+  "desc": "Minecraft launcher",
+  "desc_ru": "Лаунчер Minecraft",
+  "winget": "PrismLauncher.PrismLauncher",
+  "site": "prismlauncher.org"
+ },
+ {
+  "id": "ghub",
+  "name": "Logitech G HUB",
+  "category": "Games",
+  "desc": "Logitech gear software",
+  "desc_ru": "ПО для устройств Logitech",
+  "winget": "Logitech.GHUB",
+  "site": "logitechg.com"
+ },
+ {
+  "id": "steelseries",
+  "name": "SteelSeries GG",
+  "category": "Games",
+  "desc": "SteelSeries gear software",
+  "desc_ru": "ПО для устройств SteelSeries",
+  "winget": "SteelSeries.GG",
+  "site": "steelseries.com"
+ },
+ {
+  "id": "parsec",
+  "name": "Parsec",
+  "category": "Games",
+  "desc": "Game streaming / remote play",
+  "desc_ru": "Удалённая игра и стриминг",
+  "winget": "Parsec.Parsec",
+  "site": "parsec.app"
+ },
+ {
+  "id": "moonlight",
+  "name": "Moonlight",
+  "category": "Games",
+  "desc": "NVIDIA game streaming client",
+  "desc_ru": "Клиент стриминга игр",
+  "winget": "MoonlightGameStreamingProject.Moonlight",
+  "site": "moonlight-stream.org"
+ },
+ {
+  "id": "vscode",
+  "name": "VS Code",
+  "category": "Development",
+  "desc": "Code editor",
+  "desc_ru": "Редактор кода",
+  "winget": "Microsoft.VisualStudioCode",
+  "site": "code.visualstudio.com",
+  "url": "https://code.visualstudio.com/sha/download?build=stable&os=win32-x64-user",
+  "local": "VSCodeSetup.exe",
+  "silent": [
+   "/VERYSILENT",
+   "/NORESTART",
+   "/MERGETASKS=!runcode"
+  ]
+ },
+ {
+  "id": "git",
+  "name": "Git",
+  "category": "Development",
+  "desc": "Version control",
+  "desc_ru": "Система контроля версий",
+  "winget": "Git.Git",
+  "site": "git-scm.com"
+ },
+ {
+  "id": "rustup",
+  "name": "Rustup",
+  "category": "Development",
+  "desc": "Rust toolchain installer",
+  "desc_ru": "Установщик Rust",
+  "winget": "Rustlang.Rustup",
+  "site": "rust-lang.org"
+ },
+ {
+  "id": "vs2022bt",
+  "name": "VS 2022 Build Tools",
+  "category": "Development",
+  "desc": "C++ build tools (needed by Rust MSVC)",
+  "desc_ru": "Сборка C++ (нужна для Rust)",
+  "winget": "Microsoft.VisualStudio.2022.BuildTools",
+  "site": "visualstudio.microsoft.com"
+ },
+ {
+  "id": "python",
+  "name": "Python 3",
+  "category": "Development",
+  "desc": "Python interpreter",
+  "desc_ru": "Интерпретатор Python",
+  "winget": "Python.Python.3.12",
+  "site": "python.org"
+ },
+ {
+  "id": "nodejs",
+  "name": "Node.js LTS",
+  "category": "Development",
+  "desc": "JavaScript runtime",
+  "desc_ru": "Среда JavaScript",
+  "winget": "OpenJS.NodeJS.LTS",
+  "site": "nodejs.org"
+ },
+ {
+  "id": "go",
+  "name": "Go",
+  "category": "Development",
+  "desc": "Go language",
+  "desc_ru": "Язык Go",
+  "winget": "GoLang.Go",
+  "site": "go.dev"
+ },
+ {
+  "id": "jdk",
+  "name": "Java JDK 21",
+  "category": "Development",
+  "desc": "Temurin OpenJDK",
+  "desc_ru": "Java JDK (Temurin)",
+  "winget": "EclipseAdoptium.Temurin.21.JDK",
+  "site": "adoptium.net"
+ },
+ {
+  "id": "notepadpp",
+  "name": "Notepad++",
+  "category": "Development",
+  "desc": "Text editor",
+  "desc_ru": "Текстовый редактор",
+  "winget": "Notepad++.Notepad++",
+  "site": "notepad-plus-plus.org"
+ },
+ {
+  "id": "terminal",
+  "name": "Windows Terminal",
+  "category": "Development",
+  "desc": "Modern terminal",
+  "desc_ru": "Современный терминал",
+  "winget": "Microsoft.WindowsTerminal",
+  "site": "microsoft.com"
+ },
+ {
+  "id": "powershell",
+  "name": "PowerShell 7",
+  "category": "Development",
+  "desc": "Modern PowerShell",
+  "desc_ru": "Современный PowerShell",
+  "winget": "Microsoft.PowerShell",
+  "site": "microsoft.com/powershell"
+ },
+ {
+  "id": "github",
+  "name": "GitHub Desktop",
+  "category": "Development",
+  "desc": "Git GUI",
+  "desc_ru": "Git с интерфейсом",
+  "winget": "GitHub.GitHubDesktop",
+  "site": "desktop.github.com"
+ },
+ {
+  "id": "jetbrains",
+  "name": "JetBrains Toolbox",
+  "category": "Development",
+  "desc": "JetBrains IDE manager",
+  "desc_ru": "Менеджер IDE JetBrains",
+  "winget": "JetBrains.Toolbox",
+  "site": "jetbrains.com"
+ },
+ {
+  "id": "docker",
+  "name": "Docker Desktop",
+  "category": "Development",
+  "desc": "Containers",
+  "desc_ru": "Контейнеры",
+  "winget": "Docker.DockerDesktop",
+  "site": "docker.com"
+ },
+ {
+  "id": "postman",
+  "name": "Postman",
+  "category": "Development",
+  "desc": "API testing",
+  "desc_ru": "Тестирование API",
+  "winget": "Postman.Postman",
+  "site": "postman.com"
+ },
+ {
+  "id": "cursor",
+  "name": "Cursor",
+  "category": "Development",
+  "desc": "AI code editor",
+  "desc_ru": "Редактор кода с ИИ",
+  "winget": "Anysphere.Cursor",
+  "site": "cursor.com"
+ },
+ {
+  "id": "zed",
+  "name": "Zed",
+  "category": "Development",
+  "desc": "Fast code editor",
+  "desc_ru": "Быстрый редактор кода",
+  "winget": "ZedIndustries.Zed",
+  "site": "zed.dev"
+ },
+ {
+  "id": "sublime",
+  "name": "Sublime Text",
+  "category": "Development",
+  "desc": "Text editor",
+  "desc_ru": "Текстовый редактор",
+  "winget": "SublimeHQ.SublimeText.4",
+  "site": "sublimetext.com"
+ },
+ {
+  "id": "neovim",
+  "name": "Neovim",
+  "category": "Development",
+  "desc": "Terminal editor",
+  "desc_ru": "Терминальный редактор",
+  "winget": "Neovim.Neovim",
+  "site": "neovim.io"
+ },
+ {
+  "id": "wireshark",
+  "name": "Wireshark",
+  "category": "Development",
+  "desc": "Network analyzer",
+  "desc_ru": "Анализатор сети",
+  "winget": "WiresharkFoundation.Wireshark",
+  "site": "wireshark.org"
+ },
+ {
+  "id": "putty",
+  "name": "PuTTY",
+  "category": "Development",
+  "desc": "SSH client",
+  "desc_ru": "SSH-клиент",
+  "winget": "PuTTY.PuTTY",
+  "site": "putty.org"
+ },
+ {
+  "id": "winscp",
+  "name": "WinSCP",
+  "category": "Development",
+  "desc": "SFTP / SCP client",
+  "desc_ru": "Клиент SFTP / SCP",
+  "winget": "WinSCP.WinSCP",
+  "site": "winscp.net"
+ },
+ {
+  "id": "dbeaver",
+  "name": "DBeaver",
+  "category": "Development",
+  "desc": "Database client",
+  "desc_ru": "Клиент баз данных",
+  "winget": "dbeaver.dbeaver",
+  "site": "dbeaver.io"
+ },
+ {
+  "id": "hxd",
+  "name": "HxD",
+  "category": "Development",
+  "desc": "Hex editor",
+  "desc_ru": "Hex-редактор",
+  "winget": "MHNexus.HxD",
+  "site": "mh-nexus.de"
+ },
+ {
+  "id": "7zip",
+  "name": "7-Zip",
+  "category": "Utilities",
+  "desc": "Archiver",
+  "desc_ru": "Архиватор",
+  "winget": "7zip.7zip",
+  "site": "7-zip.org",
+  "url": "https://www.7-zip.org/a/7z2409-x64.exe",
+  "local": "7z-x64.exe",
+  "silent": [
+   "/S"
+  ]
+ },
+ {
+  "id": "nanazip",
+  "name": "NanaZip",
+  "category": "Utilities",
+  "desc": "Modern archiver",
+  "desc_ru": "Современный архиватор",
+  "winget": "M2Team.NanaZip",
+  "site": "github.com",
+  "icon": "https://github.com/M2Team.png?size=256"
+ },
+ {
+  "id": "peazip",
+  "name": "PeaZip",
+  "category": "Utilities",
+  "desc": "Archiver",
+  "desc_ru": "Архиватор",
+  "winget": "Giorgiotani.Peazip",
+  "site": "peazip.github.io"
+ },
+ {
+  "id": "everything",
+  "name": "Everything",
+  "category": "Utilities",
+  "desc": "Instant file search",
+  "desc_ru": "Мгновенный поиск файлов",
+  "winget": "voidtools.Everything",
+  "site": "voidtools.com"
+ },
+ {
+  "id": "powertoys",
+  "name": "PowerToys",
+  "category": "Utilities",
+  "desc": "Microsoft power tools",
+  "desc_ru": "Утилиты от Microsoft",
+  "winget": "Microsoft.PowerToys",
+  "site": "microsoft.com"
+ },
+ {
+  "id": "sharex",
+  "name": "ShareX",
+  "category": "Utilities",
+  "desc": "Screenshots and recording",
+  "desc_ru": "Скриншоты и запись экрана",
+  "winget": "ShareX.ShareX",
+  "site": "getsharex.com"
+ },
+ {
+  "id": "greenshot",
+  "name": "Greenshot",
+  "category": "Utilities",
+  "desc": "Screenshot tool",
+  "desc_ru": "Скриншоты",
+  "winget": "Greenshot.Greenshot",
+  "site": "getgreenshot.org"
+ },
+ {
+  "id": "revo",
+  "name": "Revo Uninstaller",
+  "category": "Utilities",
+  "desc": "Deep uninstaller",
+  "desc_ru": "Удаление программ с остатками",
+  "winget": "RevoUninstaller.RevoUninstaller",
+  "site": "revouninstaller.com"
+ },
+ {
+  "id": "bcuninstaller",
+  "name": "Bulk Crap Uninstaller",
+  "category": "Utilities",
+  "desc": "Mass uninstaller",
+  "desc_ru": "Массовое удаление программ",
+  "winget": "Klocman.BulkCrapUninstaller",
+  "site": "bcuninstaller.com"
+ },
+ {
+  "id": "windirstat",
+  "name": "WinDirStat",
+  "category": "Utilities",
+  "desc": "Disk usage viewer",
+  "desc_ru": "Что занимает место на диске",
+  "winget": "WinDirStat.WinDirStat",
+  "site": "windirstat.net"
+ },
+ {
+  "id": "wiztree",
+  "name": "WizTree",
+  "category": "Utilities",
+  "desc": "Very fast disk usage",
+  "desc_ru": "Очень быстрый анализ диска",
+  "winget": "AntibodySoftware.WizTree",
+  "site": "diskanalyzer.com"
+ },
+ {
+  "id": "autoruns",
+  "name": "Autoruns",
+  "category": "Utilities",
+  "desc": "Startup manager",
+  "desc_ru": "Управление автозагрузкой",
+  "winget": "Microsoft.Sysinternals.Autoruns",
+  "site": "microsoft.com"
+ },
+ {
+  "id": "procexp",
+  "name": "Process Explorer",
+  "category": "Utilities",
+  "desc": "Advanced task manager",
+  "desc_ru": "Продвинутый диспетчер задач",
+  "winget": "Microsoft.Sysinternals.ProcessExplorer",
+  "site": "microsoft.com"
+ },
+ {
+  "id": "sumatra",
+  "name": "SumatraPDF",
+  "category": "Utilities",
+  "desc": "Light PDF reader",
+  "desc_ru": "Лёгкий PDF-ридер",
+  "winget": "SumatraPDF.SumatraPDF",
+  "site": "sumatrapdfreader.org"
+ },
+ {
+  "id": "rufus",
+  "name": "Rufus",
+  "category": "Utilities",
+  "desc": "Make bootable USB drives",
+  "desc_ru": "Создание загрузочных флешек",
+  "winget": "Rufus.Rufus",
+  "site": "rufus.ie"
+ },
+ {
+  "id": "ventoy",
+  "name": "Ventoy",
+  "category": "Utilities",
+  "desc": "Multi-boot USB",
+  "desc_ru": "Мультизагрузочная флешка",
+  "winget": "Ventoy.Ventoy",
+  "site": "ventoy.net"
+ },
+ {
+  "id": "etcher",
+  "name": "balenaEtcher",
+  "category": "Utilities",
+  "desc": "Write images to USB",
+  "desc_ru": "Запись образов на флешку",
+  "winget": "Balena.Etcher",
+  "site": "etcher.balena.io"
+ },
+ {
+  "id": "anydesk",
+  "name": "AnyDesk",
+  "category": "Utilities",
+  "desc": "Remote desktop",
+  "desc_ru": "Удалённый доступ",
+  "winget": "AnyDeskSoftwareGmbH.AnyDesk",
+  "site": "anydesk.com"
+ },
+ {
+  "id": "teamviewer",
+  "name": "TeamViewer",
+  "category": "Utilities",
+  "desc": "Remote desktop",
+  "desc_ru": "Удалённый доступ",
+  "winget": "TeamViewer.TeamViewer",
+  "site": "teamviewer.com"
+ },
+ {
+  "id": "rustdesk",
+  "name": "RustDesk",
+  "category": "Utilities",
+  "desc": "Open source remote desktop",
+  "desc_ru": "Открытый удалённый доступ",
+  "winget": "RustDesk.RustDesk",
+  "site": "rustdesk.com"
+ },
+ {
+  "id": "qbittorrent",
+  "name": "qBittorrent",
+  "category": "Utilities",
+  "desc": "Torrent client",
+  "desc_ru": "Торрент-клиент",
+  "winget": "qBittorrent.qBittorrent",
+  "site": "qbittorrent.org"
+ },
+ {
+  "id": "flowlauncher",
+  "name": "Flow Launcher",
+  "category": "Utilities",
+  "desc": "App launcher / search",
+  "desc_ru": "Быстрый запуск и поиск",
+  "winget": "Flow-Launcher.Flow-Launcher",
+  "site": "flowlauncher.com"
+ },
+ {
+  "id": "ahk",
+  "name": "AutoHotkey",
+  "category": "Utilities",
+  "desc": "Scripting and hotkeys",
+  "desc_ru": "Скрипты и горячие клавиши",
+  "winget": "AutoHotkey.AutoHotkey",
+  "site": "autohotkey.com"
+ },
+ {
+  "id": "ditto",
+  "name": "Ditto",
+  "category": "Utilities",
+  "desc": "Clipboard history",
+  "desc_ru": "История буфера обмена",
+  "winget": "Ditto.Ditto",
+  "site": "ditto-cp.sourceforge.io"
+ },
+ {
+  "id": "files",
+  "name": "Files",
+  "category": "Utilities",
+  "desc": "Modern file explorer",
+  "desc_ru": "Современный проводник",
+  "winget": "FilesCommunity.Files",
+  "site": "files.community"
+ },
+ {
+  "id": "memreduct",
+  "name": "Mem Reduct",
+  "category": "Utilities",
+  "desc": "Free up RAM",
+  "desc_ru": "Очистка оперативной памяти",
+  "winget": "Henry++.MemReduct",
+  "site": "henrypp.org"
+ },
+ {
+  "id": "eartrumpet",
+  "name": "EarTrumpet",
+  "category": "Utilities",
+  "desc": "Per-app volume",
+  "desc_ru": "Громкость для каждого приложения",
+  "winget": "File-New-Project.EarTrumpet",
+  "site": "eartrumpet.app"
+ },
+ {
+  "id": "windhawk",
+  "name": "Windhawk",
+  "category": "Utilities",
+  "desc": "Windows customization",
+  "desc_ru": "Кастомизация Windows",
+  "winget": "RamenSoftware.Windhawk",
+  "site": "windhawk.net",
+  "icon": "https://github.com/ramensoftware.png?size=256"
+ },
+ {
+  "id": "translucenttb",
+  "name": "TranslucentTB",
+  "category": "Utilities",
+  "desc": "Transparent taskbar",
+  "desc_ru": "Прозрачная панель задач",
+  "winget": "CharlesMilette.TranslucentTB",
+  "site": "github.com",
+  "icon": "https://github.com/TranslucentTB.png?size=256"
+ },
+ {
+  "id": "gdrive",
+  "name": "Google Drive",
+  "category": "Utilities",
+  "desc": "Cloud storage",
+  "desc_ru": "Облачное хранилище",
+  "winget": "Google.GoogleDrive",
+  "site": "drive.google.com"
+ },
+ {
+  "id": "dropbox",
+  "name": "Dropbox",
+  "category": "Utilities",
+  "desc": "Cloud storage",
+  "desc_ru": "Облачное хранилище",
+  "winget": "Dropbox.Dropbox",
+  "site": "dropbox.com"
+ },
+ {
+  "id": "mega",
+  "name": "MEGA",
+  "category": "Utilities",
+  "desc": "Cloud storage",
+  "desc_ru": "Облачное хранилище",
+  "winget": "Mega.MEGASync",
+  "site": "mega.io"
+ },
+ {
+  "id": "crystaldisk",
+  "name": "CrystalDiskInfo",
+  "category": "Hardware",
+  "desc": "Disk health (SMART)",
+  "desc_ru": "Состояние дисков (SMART)",
+  "winget": "CrystalDewWorld.CrystalDiskInfo",
+  "site": "crystalmark.info"
+ },
+ {
+  "id": "crystalmark",
+  "name": "CrystalDiskMark",
+  "category": "Hardware",
+  "desc": "Disk speed test",
+  "desc_ru": "Тест скорости диска",
+  "winget": "CrystalDewWorld.CrystalDiskMark",
+  "site": "crystalmark.info"
+ },
+ {
+  "id": "hwinfo",
+  "name": "HWiNFO",
+  "category": "Hardware",
+  "desc": "Hardware info and sensors",
+  "desc_ru": "Информация о железе и датчики",
+  "winget": "REALiX.HWiNFO",
+  "site": "hwinfo.com"
+ },
+ {
+  "id": "cpuz",
+  "name": "CPU-Z",
+  "category": "Hardware",
+  "desc": "CPU/RAM info",
+  "desc_ru": "Информация о процессоре и памяти",
+  "winget": "CPUID.CPU-Z",
+  "site": "cpuid.com"
+ },
+ {
+  "id": "hwmonitor",
+  "name": "HWMonitor",
+  "category": "Hardware",
+  "desc": "Temperatures and voltages",
+  "desc_ru": "Температуры и напряжения",
+  "winget": "CPUID.HWMonitor",
+  "site": "cpuid.com"
+ },
+ {
+  "id": "gpuz",
+  "name": "GPU-Z",
+  "category": "Hardware",
+  "desc": "GPU info",
+  "desc_ru": "Информация о видеокарте",
+  "winget": "TechPowerUp.GPU-Z",
+  "site": "techpowerup.com"
+ },
+ {
+  "id": "coretemp",
+  "name": "Core Temp",
+  "category": "Hardware",
+  "desc": "CPU temperature",
+  "desc_ru": "Температура процессора",
+  "winget": "ALCPU.CoreTemp",
+  "site": "alcpu.com"
+ },
+ {
+  "id": "lhm",
+  "name": "LibreHardwareMonitor",
+  "category": "Hardware",
+  "desc": "Open source sensors",
+  "desc_ru": "Датчики (открытый код)",
+  "winget": "LibreHardwareMonitor.LibreHardwareMonitor",
+  "site": "github.com",
+  "icon": "https://github.com/LibreHardwareMonitor.png?size=256"
+ },
+ {
+  "id": "afterburner",
+  "name": "MSI Afterburner",
+  "category": "Hardware",
+  "desc": "GPU tuning and overlay",
+  "desc_ru": "Разгон видеокарты и оверлей",
+  "winget": "Guru3D.Afterburner",
+  "site": "msi.com"
+ },
+ {
+  "id": "furmark",
+  "name": "FurMark",
+  "category": "Hardware",
+  "desc": "GPU stress test",
+  "desc_ru": "Стресс-тест видеокарты",
+  "winget": "Geeks3D.FurMark",
+  "site": "geeks3d.com"
+ },
+ {
+  "id": "occt",
+  "name": "OCCT",
+  "category": "Hardware",
+  "desc": "Stress tests",
+  "desc_ru": "Стресс-тесты системы",
+  "winget": "OCBase.OCCT.Personal",
+  "site": "ocbase.com"
+ },
+ {
+  "id": "ddu",
+  "name": "Display Driver Uninstaller",
+  "category": "Hardware",
+  "desc": "Clean GPU driver removal",
+  "desc_ru": "Чистое удаление драйверов видеокарты",
+  "winget": "Wagnardsoft.DisplayDriverUninstaller",
+  "site": "wagnardsoft.com"
+ },
+ {
+  "id": "nvidiaapp",
+  "name": "NVIDIA App",
+  "category": "Hardware",
+  "desc": "NVIDIA drivers",
+  "desc_ru": "Драйверы NVIDIA",
+  "winget": "Nvidia.NvidiaApp",
+  "site": "nvidia.com"
+ },
+ {
+  "id": "nvcleanstall",
+  "name": "NVCleanstall",
+  "category": "Hardware",
+  "desc": "Custom NVIDIA driver install",
+  "desc_ru": "Чистая установка драйвера NVIDIA",
+  "winget": "TechPowerUp.NVCleanstall",
+  "site": "techpowerup.com"
+ },
+ {
+  "id": "intelsupport",
+  "name": "Intel Driver Assistant",
+  "category": "Hardware",
+  "desc": "Intel drivers",
+  "desc_ru": "Драйверы Intel",
+  "winget": "Intel.IntelDriverAndSupportAssistant",
+  "site": "intel.com"
+ },
+ {
+  "id": "spotify",
+  "name": "Spotify",
+  "category": "Media",
+  "desc": "Music",
+  "desc_ru": "Музыка",
+  "winget": "Spotify.Spotify",
+  "site": "spotify.com"
+ },
+ {
+  "id": "vlc",
+  "name": "VLC",
+  "category": "Media",
+  "desc": "Media player",
+  "desc_ru": "Видеоплеер",
+  "winget": "VideoLAN.VLC",
+  "site": "videolan.org"
+ },
+ {
+  "id": "mpv",
+  "name": "mpv",
+  "category": "Media",
+  "desc": "Minimal video player",
+  "desc_ru": "Минималистичный видеоплеер",
+  "winget": "shinchiro.mpv",
+  "site": "mpv.io"
+ },
+ {
+  "id": "mpchc",
+  "name": "MPC-HC",
+  "category": "Media",
+  "desc": "Classic video player",
+  "desc_ru": "Классический видеоплеер",
+  "winget": "clsid2.mpc-hc",
+  "site": "github.com",
+  "icon": "https://github.com/clsid2.png?size=256"
+ },
+ {
+  "id": "foobar",
+  "name": "foobar2000",
+  "category": "Media",
+  "desc": "Music player",
+  "desc_ru": "Музыкальный плеер",
+  "winget": "PeterPawlowski.foobar2000",
+  "site": "foobar2000.org"
+ },
+ {
+  "id": "aimp",
+  "name": "AIMP",
+  "category": "Media",
+  "desc": "Music player",
+  "desc_ru": "Музыкальный плеер",
+  "winget": "AIMP.AIMP",
+  "site": "aimp.ru"
+ },
+ {
+  "id": "obs",
+  "name": "OBS Studio",
+  "category": "Media",
+  "desc": "Streaming and recording",
+  "desc_ru": "Стримы и запись экрана",
+  "winget": "OBSProject.OBSStudio",
+  "site": "obsproject.com"
+ },
+ {
+  "id": "handbrake",
+  "name": "HandBrake",
+  "category": "Media",
+  "desc": "Video converter",
+  "desc_ru": "Конвертер видео",
+  "winget": "HandBrake.HandBrake",
+  "site": "handbrake.fr"
+ },
+ {
+  "id": "ffmpeg",
+  "name": "FFmpeg",
+  "category": "Media",
+  "desc": "Video/audio toolkit",
+  "desc_ru": "Утилита для видео и аудио",
+  "winget": "Gyan.FFmpeg",
+  "site": "ffmpeg.org"
+ },
+ {
+  "id": "ytdlp",
+  "name": "yt-dlp",
+  "category": "Media",
+  "desc": "Video downloader",
+  "desc_ru": "Скачивание видео",
+  "winget": "yt-dlp.yt-dlp",
+  "site": "github.com",
+  "icon": "https://github.com/yt-dlp.png?size=256"
+ },
+ {
+  "id": "audacity",
+  "name": "Audacity",
+  "category": "Media",
+  "desc": "Audio editor",
+  "desc_ru": "Аудиоредактор",
+  "winget": "Audacity.Audacity",
+  "site": "audacityteam.org"
+ },
+ {
+  "id": "voicemeeter",
+  "name": "Voicemeeter",
+  "category": "Media",
+  "desc": "Virtual audio mixer",
+  "desc_ru": "Виртуальный аудиомикшер",
+  "winget": "VB-Audio.Voicemeeter",
+  "site": "vb-audio.com"
+ },
+ {
+  "id": "kdenlive",
+  "name": "Kdenlive",
+  "category": "Media",
+  "desc": "Video editor",
+  "desc_ru": "Видеоредактор",
+  "winget": "KDE.Kdenlive",
+  "site": "kdenlive.org"
+ },
+ {
+  "id": "davinci",
+  "name": "DaVinci Resolve",
+  "category": "Media",
+  "desc": "Pro video editor",
+  "desc_ru": "Профессиональный видеомонтаж",
+  "winget": "BlackmagicDesign.DaVinciResolve",
+  "site": "blackmagicdesign.com"
+ },
+ {
+  "id": "gimp",
+  "name": "GIMP",
+  "category": "Media",
+  "desc": "Image editor",
+  "desc_ru": "Редактор изображений",
+  "winget": "GIMP.GIMP",
+  "site": "gimp.org"
+ },
+ {
+  "id": "krita",
+  "name": "Krita",
+  "category": "Media",
+  "desc": "Digital painting",
+  "desc_ru": "Цифровое рисование",
+  "winget": "KDE.Krita",
+  "site": "krita.org"
+ },
+ {
+  "id": "paintnet",
+  "name": "Paint.NET",
+  "category": "Media",
+  "desc": "Image editor",
+  "desc_ru": "Редактор изображений",
+  "winget": "dotPDN.PaintDotNet",
+  "site": "getpaint.net"
+ },
+ {
+  "id": "inkscape",
+  "name": "Inkscape",
+  "category": "Media",
+  "desc": "Vector graphics",
+  "desc_ru": "Векторная графика",
+  "winget": "Inkscape.Inkscape",
+  "site": "inkscape.org"
+ },
+ {
+  "id": "blender",
+  "name": "Blender",
+  "category": "Media",
+  "desc": "3D creation suite",
+  "desc_ru": "3D-моделирование",
+  "winget": "BlenderFoundation.Blender",
+  "site": "blender.org"
+ },
+ {
+  "id": "irfanview",
+  "name": "IrfanView",
+  "category": "Media",
+  "desc": "Image viewer",
+  "desc_ru": "Просмотр изображений",
+  "winget": "IrfanSkiljan.IrfanView",
+  "site": "irfanview.com"
+ },
+ {
+  "id": "kodi",
+  "name": "Kodi",
+  "category": "Media",
+  "desc": "Media center",
+  "desc_ru": "Медиацентр",
+  "winget": "XBMCFoundation.Kodi",
+  "site": "kodi.tv"
+ },
+ {
+  "id": "libreoffice",
+  "name": "LibreOffice",
+  "category": "Office",
+  "desc": "Free office suite",
+  "desc_ru": "Бесплатный офисный пакет",
+  "winget": "TheDocumentFoundation.LibreOffice",
+  "site": "libreoffice.org"
+ },
+ {
+  "id": "onlyoffice",
+  "name": "ONLYOFFICE",
+  "category": "Office",
+  "desc": "Office suite",
+  "desc_ru": "Офисный пакет",
+  "winget": "ONLYOFFICE.DesktopEditors",
+  "site": "onlyoffice.com"
+ },
+ {
+  "id": "wps",
+  "name": "WPS Office",
+  "category": "Office",
+  "desc": "Office suite",
+  "desc_ru": "Офисный пакет",
+  "winget": "Kingsoft.WPSOffice",
+  "site": "wps.com"
+ },
+ {
+  "id": "acrobat",
+  "name": "Adobe Acrobat Reader",
+  "category": "Office",
+  "desc": "PDF reader",
+  "desc_ru": "Чтение PDF",
+  "winget": "Adobe.Acrobat.Reader.64-bit",
+  "site": "adobe.com"
+ },
+ {
+  "id": "foxit",
+  "name": "Foxit PDF Reader",
+  "category": "Office",
+  "desc": "PDF reader",
+  "desc_ru": "Чтение PDF",
+  "winget": "Foxit.FoxitReader",
+  "site": "foxit.com"
+ },
+ {
+  "id": "pdfgear",
+  "name": "PDFgear",
+  "category": "Office",
+  "desc": "Free PDF editor",
+  "desc_ru": "Бесплатный PDF-редактор",
+  "winget": "PDFgear.PDFgear",
+  "site": "pdfgear.com"
+ },
+ {
+  "id": "obsidian",
+  "name": "Obsidian",
+  "category": "Office",
+  "desc": "Notes",
+  "desc_ru": "Заметки",
+  "winget": "Obsidian.Obsidian",
+  "site": "obsidian.md"
+ },
+ {
+  "id": "notion",
+  "name": "Notion",
+  "category": "Office",
+  "desc": "Notes and docs",
+  "desc_ru": "Заметки и документы",
+  "winget": "Notion.Notion",
+  "site": "notion.so"
+ },
+ {
+  "id": "joplin",
+  "name": "Joplin",
+  "category": "Office",
+  "desc": "Notes",
+  "desc_ru": "Заметки",
+  "winget": "Joplin.Joplin",
+  "site": "joplinapp.org"
+ },
+ {
+  "id": "calibre",
+  "name": "Calibre",
+  "category": "Office",
+  "desc": "E-book manager",
+  "desc_ru": "Электронные книги",
+  "winget": "calibre.calibre",
+  "site": "calibre-ebook.com"
+ },
+ {
+  "id": "drawio",
+  "name": "draw.io",
+  "category": "Office",
+  "desc": "Diagrams",
+  "desc_ru": "Диаграммы и схемы",
+  "winget": "JGraph.Draw",
+  "site": "drawio.com"
+ },
+ {
+  "id": "bitwarden",
+  "name": "Bitwarden",
+  "category": "Security",
+  "desc": "Password manager",
+  "desc_ru": "Менеджер паролей",
+  "winget": "Bitwarden.Bitwarden",
+  "site": "bitwarden.com"
+ },
+ {
+  "id": "keepassxc",
+  "name": "KeePassXC",
+  "category": "Security",
+  "desc": "Offline password manager",
+  "desc_ru": "Офлайн-менеджер паролей",
+  "winget": "KeePassXCTeam.KeePassXC",
+  "site": "keepassxc.org"
+ },
+ {
+  "id": "malwarebytes",
+  "name": "Malwarebytes",
+  "category": "Security",
+  "desc": "Malware scanner",
+  "desc_ru": "Поиск вредоносного ПО",
+  "winget": "Malwarebytes.Malwarebytes",
+  "site": "malwarebytes.com"
+ },
+ {
+  "id": "protonvpn",
+  "name": "Proton VPN",
+  "category": "Security",
+  "desc": "VPN",
+  "desc_ru": "VPN",
+  "winget": "Proton.ProtonVPN",
+  "site": "protonvpn.com"
+ },
+ {
+  "id": "wireguard",
+  "name": "WireGuard",
+  "category": "Security",
+  "desc": "VPN protocol client",
+  "desc_ru": "VPN-клиент WireGuard",
+  "winget": "WireGuard.WireGuard",
+  "site": "wireguard.com"
+ },
+ {
+  "id": "warp",
+  "name": "Cloudflare WARP",
+  "category": "Security",
+  "desc": "Free VPN-like DNS/tunnel",
+  "desc_ru": "Бесплатный защищённый туннель",
+  "winget": "Cloudflare.Warp",
+  "site": "cloudflare.com"
+ },
+ {
+  "id": "tailscale",
+  "name": "Tailscale",
+  "category": "Security",
+  "desc": "Private network",
+  "desc_ru": "Личная защищённая сеть",
+  "winget": "Tailscale.Tailscale",
+  "site": "tailscale.com"
+ },
+ {
+  "id": "veracrypt",
+  "name": "VeraCrypt",
+  "category": "Security",
+  "desc": "Disk encryption",
+  "desc_ru": "Шифрование дисков",
+  "winget": "IDRIX.VeraCrypt",
+  "site": "veracrypt.fr"
+ },
+ {
+  "id": "simplewall",
+  "name": "simplewall",
+  "category": "Security",
+  "desc": "Light firewall",
+  "desc_ru": "Лёгкий файрвол",
+  "winget": "Henry++.simplewall",
+  "site": "henrypp.org"
+ },
+ {
+  "id": "shutup10",
+  "name": "O&O ShutUp10++",
+  "category": "Security",
+  "desc": "Privacy settings tool",
+  "desc_ru": "Настройки приватности",
+  "winget": "OO-Software.ShutUp10",
+  "site": "oo-software.com"
+ },
+ {
+  "id": "vcredist",
+  "name": "Visual C++ Runtimes",
+  "category": "Runtimes",
+  "desc": "All-in-one VC++ redistributables",
+  "desc_ru": "Все пакеты Visual C++",
+  "winget": "abbodi1406.vcredist",
+  "site": "github.com",
+  "icon": "https://github.com/abbodi1406.png?size=256"
+ },
+ {
+  "id": "dotnet8",
+  "name": "NET Desktop Runtime 8",
+  "category": "Runtimes",
+  "desc": ".NET runtime",
+  "desc_ru": "Среда .NET 8",
+  "winget": "Microsoft.DotNet.DesktopRuntime.8",
+  "site": "dotnet.microsoft.com"
+ },
+ {
+  "id": "dotnet9",
+  "name": "NET Desktop Runtime 9",
+  "category": "Runtimes",
+  "desc": ".NET runtime",
+  "desc_ru": "Среда .NET 9",
+  "winget": "Microsoft.DotNet.DesktopRuntime.9",
+  "site": "dotnet.microsoft.com"
+ },
+ {
+  "id": "directx",
+  "name": "DirectX Runtime",
+  "category": "Runtimes",
+  "desc": "DirectX end-user runtime",
+  "desc_ru": "Библиотеки DirectX",
+  "winget": "Microsoft.DirectX",
+  "site": "microsoft.com"
+ },
+ {
+  "id": "webview2",
+  "name": "WebView2 Runtime",
+  "category": "Runtimes",
+  "desc": "Needed by many apps",
+  "desc_ru": "Нужен многим программам",
+  "winget": "Microsoft.EdgeWebView2Runtime",
+  "site": "microsoft.com"
+ },
+ {
+  "id": "jre",
+  "name": "Java Runtime 17",
+  "category": "Runtimes",
+  "desc": "Java runtime",
+  "desc_ru": "Среда Java",
+  "winget": "EclipseAdoptium.Temurin.17.JRE",
+  "site": "adoptium.net"
+ },
+ {
+  "id": "vs2022",
+  "name": "Visual Studio 2022",
+  "category": "Development",
+  "desc": "Full IDE (Community, free)",
+  "desc_ru": "Полная IDE (Community, бесплатная)",
+  "winget": "Microsoft.VisualStudio.2022.Community",
+  "site": "visualstudio.microsoft.com"
+ },
+ {
+  "id": "androidstudio",
+  "name": "Android Studio",
+  "category": "Development",
+  "desc": "Android development",
+  "desc_ru": "Разработка под Android",
+  "winget": "Google.AndroidStudio",
+  "site": "developer.android.com"
+ },
+ {
+  "id": "unityhub",
+  "name": "Unity Hub",
+  "category": "Development",
+  "desc": "Unity games engine manager",
+  "desc_ru": "Менеджер Unity",
+  "winget": "Unity.UnityHub",
+  "site": "unity.com"
+ },
+ {
+  "id": "godot",
+  "name": "Godot",
+  "category": "Development",
+  "desc": "Open source game engine",
+  "desc_ru": "Игровой движок с открытым кодом",
+  "winget": "GodotEngine.GodotEngine",
+  "site": "godotengine.org"
+ },
+ {
+  "id": "cmake",
+  "name": "CMake",
+  "category": "Development",
+  "desc": "C/C++ build system",
+  "desc_ru": "Система сборки C/C++",
+  "winget": "Kitware.CMake",
+  "site": "cmake.org"
+ },
+ {
+  "id": "llvm",
+  "name": "LLVM / Clang",
+  "category": "Development",
+  "desc": "C/C++ compiler",
+  "desc_ru": "Компилятор C/C++",
+  "winget": "LLVM.LLVM",
+  "site": "llvm.org"
+ },
+ {
+  "id": "msys2",
+  "name": "MSYS2",
+  "category": "Development",
+  "desc": "GCC and Unix tools on Windows",
+  "desc_ru": "GCC и Unix-инструменты в Windows",
+  "winget": "MSYS2.MSYS2",
+  "site": "msys2.org"
+ },
+ {
+  "id": "dotnetsdk8",
+  "name": "NET SDK 8",
+  "category": "Development",
+  "desc": ".NET development kit",
+  "desc_ru": "Набор разработчика .NET",
+  "winget": "Microsoft.DotNet.SDK.8",
+  "site": "dotnet.microsoft.com"
+ },
+ {
+  "id": "bun",
+  "name": "Bun",
+  "category": "Development",
+  "desc": "Fast JavaScript runtime",
+  "desc_ru": "Быстрая среда JavaScript",
+  "winget": "Oven-sh.Bun",
+  "site": "bun.sh"
+ },
+ {
+  "id": "uv",
+  "name": "uv",
+  "category": "Development",
+  "desc": "Fast Python package manager",
+  "desc_ru": "Быстрый менеджер пакетов Python",
+  "winget": "astral-sh.uv",
+  "site": "astral.sh"
+ },
+ {
+  "id": "ohmyposh",
+  "name": "Oh My Posh",
+  "category": "Development",
+  "desc": "Pretty terminal prompt",
+  "desc_ru": "Красивая строка терминала",
+  "winget": "JanDeDobbeleer.OhMyPosh",
+  "site": "ohmyposh.dev"
+ },
+ {
+  "id": "winmerge",
+  "name": "WinMerge",
+  "category": "Development",
+  "desc": "Compare files and folders",
+  "desc_ru": "Сравнение файлов и папок",
+  "winget": "WinMerge.WinMerge",
+  "site": "winmerge.org"
+ },
+ {
+  "id": "filezilla",
+  "name": "FileZilla",
+  "category": "Development",
+  "desc": "FTP / SFTP client",
+  "desc_ru": "FTP / SFTP клиент",
+  "winget": "TimKosse.FileZilla.Client",
+  "site": "filezilla-project.org"
+ },
+ {
+  "id": "heidisql",
+  "name": "HeidiSQL",
+  "category": "Development",
+  "desc": "Database client",
+  "desc_ru": "Клиент баз данных",
+  "winget": "HeidiSQL.HeidiSQL",
+  "site": "heidisql.com"
+ },
+ {
+  "id": "adbtools",
+  "name": "Android Platform Tools",
+  "category": "Development",
+  "desc": "adb and fastboot",
+  "desc_ru": "adb и fastboot",
+  "winget": "Google.PlatformTools",
+  "site": "developer.android.com"
+ },
+ {
+  "id": "fork",
+  "name": "Fork",
+  "category": "Development",
+  "desc": "Fast Git client",
+  "desc_ru": "Быстрый Git-клиент",
+  "winget": "Fork.Fork",
+  "site": "git-fork.com"
+ },
+ {
+  "id": "ollama",
+  "name": "Ollama",
+  "category": "Development",
+  "desc": "Run AI models locally",
+  "desc_ru": "Локальные нейросети",
+  "winget": "Ollama.Ollama",
+  "site": "ollama.com"
+ },
+ {
+  "id": "lmstudio",
+  "name": "LM Studio",
+  "category": "Development",
+  "desc": "Local AI chat and models",
+  "desc_ru": "Локальные нейросети с интерфейсом",
+  "winget": "ElementLabs.LMStudio",
+  "site": "lmstudio.ai"
+ },
+ {
+  "id": "claude",
+  "name": "Claude",
+  "category": "Development",
+  "desc": "Claude desktop app",
+  "desc_ru": "Приложение Claude",
+  "winget": "Anthropic.Claude",
+  "site": "claude.ai"
+ },
+ {
+  "id": "chatgpt",
+  "name": "ChatGPT",
+  "category": "Development",
+  "desc": "ChatGPT desktop app",
+  "desc_ru": "Приложение ChatGPT",
+  "winget": "OpenAI.ChatGPT",
+  "site": "chatgpt.com"
+ }
+]

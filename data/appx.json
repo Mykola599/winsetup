@@ -1,0 +1,177 @@
+[
+ {
+  "id": "feedback",
+  "name": "Feedback Hub",
+  "category": "Microsoft Apps",
+  "package": "Microsoft.WindowsFeedbackHub",
+  "name_ru": "Центр отзывов"
+ },
+ {
+  "id": "gethelp",
+  "name": "Get Help",
+  "category": "Microsoft Apps",
+  "package": "Microsoft.GetHelp",
+  "name_ru": "Техподдержка"
+ },
+ {
+  "id": "tips",
+  "name": "Tips",
+  "category": "Microsoft Apps",
+  "package": "Microsoft.Getstarted",
+  "name_ru": "Советы"
+ },
+ {
+  "id": "m365",
+  "name": "Microsoft 365",
+  "category": "Microsoft Apps",
+  "package": "Microsoft.MicrosoftOfficeHub",
+  "name_ru": "Microsoft 365"
+ },
+ {
+  "id": "teams",
+  "name": "Microsoft Teams",
+  "category": "Microsoft Apps",
+  "package": "MSTeams",
+  "name_ru": "Microsoft Teams"
+ },
+ {
+  "id": "outlook",
+  "name": "Outlook (new)",
+  "category": "Microsoft Apps",
+  "package": "Microsoft.OutlookForWindows",
+  "name_ru": "Outlook (новый)"
+ },
+ {
+  "id": "phonelink",
+  "name": "Phone Link",
+  "category": "Ecosystem",
+  "package": "Microsoft.YourPhone",
+  "name_ru": "Связь с телефоном"
+ },
+ {
+  "id": "clipchamp",
+  "name": "Clipchamp",
+  "category": "Utilities",
+  "package": "Clipchamp.Clipchamp",
+  "name_ru": "Clipchamp"
+ },
+ {
+  "id": "news",
+  "name": "News",
+  "category": "Web Services",
+  "package": "Microsoft.BingNews",
+  "name_ru": "Новости"
+ },
+ {
+  "id": "weather",
+  "name": "Weather",
+  "category": "Web Services",
+  "package": "Microsoft.BingWeather",
+  "name_ru": "Погода"
+ },
+ {
+  "id": "copilot",
+  "name": "Copilot",
+  "category": "Web Services",
+  "package": "Microsoft.Copilot",
+  "name_ru": "Copilot"
+ },
+ {
+  "id": "bingsearch",
+  "name": "Bing Search",
+  "category": "Web Services",
+  "package": "Microsoft.BingSearch",
+  "name_ru": "Поиск Bing"
+ },
+ {
+  "id": "devhome",
+  "name": "Dev Home",
+  "category": "Developer",
+  "package": "Microsoft.Windows.DevHome",
+  "name_ru": "Dev Home"
+ },
+ {
+  "id": "automate",
+  "name": "Power Automate",
+  "category": "Developer",
+  "package": "Microsoft.PowerAutomateDesktop",
+  "name_ru": "Power Automate"
+ },
+ {
+  "id": "solitaire",
+  "name": "Solitaire Collection",
+  "category": "Gaming",
+  "package": "Microsoft.MicrosoftSolitaireCollection",
+  "name_ru": "Солитёр"
+ },
+ {
+  "id": "xboxapp",
+  "name": "Xbox App",
+  "category": "Gaming",
+  "package": "Microsoft.GamingApp",
+  "name_ru": "Приложение Xbox"
+ },
+ {
+  "id": "xboxoverlay",
+  "name": "Xbox Game Overlay",
+  "category": "Gaming",
+  "package": "Microsoft.XboxGamingOverlay",
+  "name_ru": "Игровая панель Xbox"
+ },
+ {
+  "id": "xboxspeech",
+  "name": "Xbox Speech To Text",
+  "category": "Gaming",
+  "package": "Microsoft.XboxSpeechToTextOverlay",
+  "name_ru": "Речь в текст Xbox"
+ },
+ {
+  "id": "xboxtcui",
+  "name": "Xbox TCUI",
+  "category": "Gaming",
+  "package": "Microsoft.Xbox.TCUI",
+  "name_ru": "Xbox TCUI"
+ },
+ {
+  "id": "zunemusic",
+  "name": "Media Player (Groove)",
+  "category": "Utilities",
+  "package": "Microsoft.ZuneMusic",
+  "name_ru": "Медиаплеер (Groove)"
+ },
+ {
+  "id": "zunevideo",
+  "name": "Movies & TV",
+  "category": "Utilities",
+  "package": "Microsoft.ZuneVideo",
+  "name_ru": "Кино и ТВ"
+ },
+ {
+  "id": "sticky",
+  "name": "Sticky Notes",
+  "category": "Utilities",
+  "package": "Microsoft.MicrosoftStickyNotes",
+  "name_ru": "Записки"
+ },
+ {
+  "id": "todo",
+  "name": "To Do",
+  "category": "Utilities",
+  "package": "Microsoft.Todos",
+  "name_ru": "To Do"
+ },
+ {
+  "id": "soundrec",
+  "name": "Sound Recorder",
+  "category": "Utilities",
+  "package": "Microsoft.WindowsSoundRecorder",
+  "name_ru": "Запись голоса"
+ },
+ {
+  "id": "quickassist",
+  "name": "Quick Assist",
+  "category": "Utilities",
+  "package": "MicrosoftCorporationII.QuickAssist",
+  "name_ru": "Быстрая помощь"
+ }
+]
