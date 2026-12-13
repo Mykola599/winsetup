@@ -11,6 +11,7 @@ mod download;
 mod i18n;
 mod icons;
 mod install;
+mod office;
 mod perf;
 mod search;
 mod settings;

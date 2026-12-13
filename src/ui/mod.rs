@@ -1,6 +1,7 @@
 pub mod debloat_tab;
 pub mod disks_tab;
 pub mod install_tab;
+pub mod office_tab;
 pub mod presets_tab;
 pub mod settings_tab;
 pub mod system_tab;
@@ -39,6 +40,7 @@ pub fn top_bar(app: &mut App, ctx: &egui::Context) {
                 for (tab, name) in [
                     (Tab::Install, t(l, "Programs", "Программы")),
                     (Tab::Presets, t(l, "Presets", "Наборы")),
+                    (Tab::Office, "Office"),
                     (Tab::Tweaks, t(l, "Tweaks", "Твики")),
                     (Tab::Debloat, t(l, "Debloat", "Очистка")),
                     (Tab::Disks, t(l, "Disks", "Диски")),
@@ -134,6 +136,19 @@ pub fn confirm_dialog(app: &mut App, ctx: &egui::Context) {
             t(l, "Restore Windows apps", "Возврат приложений Windows"),
             format!("{} {}?", t(l, "Restore selected apps:", "Вернуть выбранные приложения:"), app.sel_appx.len()),
         ),
+        ConfirmKind::Office(a) => {
+            use crate::office::Action as OA;
+            let m = match a {
+                OA::Install => t(l, "Download and install Office with the selected options?", "Скачать и установить Office с выбранными параметрами?"),
+                OA::Download => t(l, "Download the Office installation files to the selected folder?", "Скачать файлы установки Office в выбранную папку?"),
+                OA::Remove => t(l, "Remove ALL Microsoft Office from this PC?", "Удалить ВЕСЬ Microsoft Office с этого ПК?"),
+                OA::RepairQuick => t(l, "Run a quick repair of Office?", "Запустить быстрое восстановление Office?"),
+                OA::RepairFull => t(l, "Run an online repair of Office? It reinstalls Office files and takes longer.", "Запустить восстановление Office через интернет? Файлы переустанавливаются, это дольше."),
+                OA::Update => t(l, "Update Office now?", "Обновить Office сейчас?"),
+                OA::Status | OA::Key => "",
+            };
+            ("Office", m.to_string())
+        }
         ConfirmKind::Maintenance(i) => {
             let m = &MAINT[i.min(MAINT.len() - 1)];
             (

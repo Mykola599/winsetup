@@ -1,6 +1,7 @@
 //! Things the user can ask for that may need a confirmation first.
 use crate::app::{App, Tab};
 use crate::install;
+use crate::office::{self, Action as OfficeAction, Mode as OfficeMode};
 use crate::system;
 use crate::tweaks;
 
@@ -11,6 +12,7 @@ pub enum ConfirmKind {
     Remove,
     Restore,
     Maintenance(usize),
+    Office(OfficeAction),
 }
 
 impl App {
@@ -66,6 +68,7 @@ impl App {
                 let list: Vec<_> = self.data.appx.iter().filter(|a| self.sel_appx.contains(&a.id)).cloned().collect();
                 self.spawn(move |sh| list.iter().for_each(|e| install::install_appx(e, sh)));
             }
+            ConfirmKind::Office(a) => self.run_office(a),
             ConfirmKind::Maintenance(i) => {
                 if let Some(m) = system::MAINT.get(i) {
                     self.spawn(move |sh| system::run_maint(m, sh));
@@ -74,3 +77,23 @@ impl App {
         }
     }
 }
+
+impl App {
+    pub fn run_office(&mut self, a: OfficeAction) {
+        if a == OfficeAction::Download && self.office.folder.trim().is_empty() {
+            self.office.folder = office::default_folder();
+        }
+        let st = self.office.clone();
+        match a {
+            OfficeAction::Install => self.spawn(move |sh| office::run(OfficeMode::Install, &st, sh)),
+            OfficeAction::Download => self.spawn(move |sh| office::run(OfficeMode::Download, &st, sh)),
+            OfficeAction::Remove => self.spawn(move |sh| office::run(OfficeMode::Remove, &st, sh)),
+            OfficeAction::RepairQuick => self.spawn(move |sh| office::repair(false, &st, sh)),
+            OfficeAction::RepairFull => self.spawn(move |sh| office::repair(true, &st, sh)),
+            OfficeAction::Update => self.spawn(move |sh| office::update(sh)),
+            OfficeAction::Status => self.spawn(move |sh| office::status(sh)),
+            OfficeAction::Key => self.spawn(move |sh| office::input_key(&st.key, sh)),
+        }
+    }
+}
+

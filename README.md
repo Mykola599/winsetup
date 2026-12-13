@@ -5,6 +5,7 @@ Fast post-install setup for Windows 11. One exe, Rust + egui. English / Русс
 - **Programs**: 170+ apps with icons, categories, search. Not in the list? Search the whole winget catalog and add the result.
 - **Presets**: one-click bundles (Programmer, Gaming PC, Everyday, Privacy, PC health check, Creator, Office, Clean Windows).
 - **My PC**: system info, quick Windows tools, repair actions (SFC, DISM, DNS, network reset...).
+- **Office**: install Microsoft Office with the official Office Deployment Tool: edition, apps, languages, architecture, offline files, repair/update, license status, your own product key (no activation workarounds).
 - **Tweaks**: 50+ registry / PowerShell tweaks, each with undo, restore point first.
 - **Debloat**: remove / restore preinstalled Microsoft apps.
 - **Disks**: visual disk map; shrink, extend, create, delete volumes, change letters.

@@ -73,7 +73,7 @@ pub fn install_app(app: &AppEntry, local_dir: Option<&Path>, threads: usize, ver
     }
 }
 
-fn signature_valid(path: &Path) -> bool {
+pub fn signature_valid(path: &Path) -> bool {
     let p = path.to_string_lossy().replace('\'', "''");
     sys::ps(&format!("(Get-AuthenticodeSignature -LiteralPath '{p}').Status"))
         .map(|s| s.trim() == "Valid")

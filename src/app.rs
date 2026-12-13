@@ -4,6 +4,7 @@ use crate::disks::{self, Disk, Part};
 use crate::i18n::Lang;
 use crate::icons;
 use crate::install;
+use crate::office::OfficeState;
 use crate::perf;
 use crate::search::SearchState;
 use crate::settings::Settings;
@@ -23,6 +24,7 @@ use std::time::{Duration, Instant};
 pub enum Tab {
     Install,
     Presets,
+    Office,
     Tweaks,
     Debloat,
     Disks,
@@ -69,9 +71,8 @@ pub struct App {
     pub web: Arc<Mutex<SearchState>>,
     pub sys: Arc<Mutex<SysState>>,
     pub perf: perf::Sampler,
-    pub ui_ms: f32,
-    pub frame_ms: f32,
     pub confirm: Option<ConfirmKind>,
+    pub office: OfficeState,
     pub show_log: bool,
     applied: (bool, u32),
 }
@@ -82,6 +83,7 @@ impl App {
         let settings = Settings::load();
         theme::apply(&cc.egui_ctx, settings.dark, settings.zoom());
 
+        let settings_ru = settings.lang.is_ru();
         let data = Data::load();
         let icons_pending = Arc::new(AtomicUsize::new(0));
         if settings.download_icons {
@@ -133,9 +135,8 @@ impl App {
             web: Arc::new(Mutex::new(SearchState::default())),
             sys: Arc::new(Mutex::new(SysState::default())),
             perf: perf::Sampler::new(),
-            ui_ms: 0.0,
-            frame_ms: 0.0,
             confirm: None,
+            office: OfficeState::new(settings_ru),
             show_log: false,
         }
     }
@@ -229,13 +230,6 @@ impl eframe::App for App {
             return;
         }
 
-        let t0 = Instant::now();
-        let dt = ctx.input(|i| i.unstable_dt) * 1000.0;
-        if dt < 100.0 {
-            // gaps longer than that are just idle time, not slow frames
-            self.frame_ms = if self.frame_ms == 0.0 { dt } else { self.frame_ms * 0.9 + dt * 0.1 };
-        }
-
         if self.applied != (self.settings.dark, self.settings.scale_pct) {
             theme::apply(ctx, self.settings.dark, self.settings.zoom());
             self.applied = (self.settings.dark, self.settings.scale_pct);
@@ -283,6 +277,7 @@ impl eframe::App for App {
             .show(ctx, |ui| match self.tab {
                 Tab::Install => ui::install_tab::show(self, ui),
                 Tab::Presets => ui::presets_tab::show(self, ui),
+                Tab::Office => ui::office_tab::show(self, ui),
                 Tab::Tweaks => ui::tweaks_tab::show(self, ui),
                 Tab::Debloat => ui::debloat_tab::show(self, ui),
                 Tab::Disks => ui::disks_tab::show(self, ui),
@@ -290,6 +285,5 @@ impl eframe::App for App {
                 Tab::Settings => ui::settings_tab::show(self, ui),
             });
         ui::confirm_dialog(self, ctx);
-        self.ui_ms = self.ui_ms * 0.9 + t0.elapsed().as_secs_f32() * 1000.0 * 0.1;
     }
 }

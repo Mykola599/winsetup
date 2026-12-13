@@ -59,17 +59,9 @@ pub fn show(app: &mut App, ui: &mut Ui) {
                 "CPU: {:.1}%     RAM: {:.0} MB",
                 app.perf.cpu_pct, app.perf.mem_mb
             ));
-            let fps = if app.frame_ms > 0.0 { format!("{:.0} ms (~{:.0} FPS)", app.frame_ms, 1000.0 / app.frame_ms.max(1.0)) } else { "-".to_string() };
-            ui.label(format!(
-                "{}: {:.1} ms   |   {}: {}",
-                t(l, "Interface code per frame", "Код интерфейса на кадр"),
-                app.ui_ms,
-                t(l, "time between frames while moving the mouse", "время между кадрами при движении мыши"),
-                fps
-            ));
             ui.label(RichText::new(t(l,
-                "Move the mouse over the window for a few seconds to measure. Updated every 2 seconds. If CPU stays high with nothing running, please tell me.",
-                "Поводите мышкой по окну несколько секунд, чтобы замерить. Обновляется каждые 2 секунды. Если CPU высокий без дела, сообщите мне.")).small().color(p.weak));
+                "Updated every 2 seconds while this tab is open.",
+                "Обновляется каждые 2 секунды, пока открыта эта вкладка.")).small().color(p.weak));
         });
 
         // ---- quick tools
